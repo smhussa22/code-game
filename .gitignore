@@ -1,0 +1,26 @@
+# Roblox place/model builds
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Roblox Studio lock files
+*.rbxl.lock
+*.rbxlx.lock
+
+# Wally installed packages (restore with `wally install`)
+/Packages/
+/ServerPackages/
+/DevPackages/
+
+# Generated
+sourcemap.json
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Claude Code settings
+.claude/settings.local.json
